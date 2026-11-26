@@ -1,0 +1,9 @@
+,0
+all 3 correct,187.0
+exactly 2,57.0
+exactly 1,38.0
+none,18.0
+only CoT,14.0
+only PoT,17.0
+only PS+,7.0
+oracle (any correct) %,94.0

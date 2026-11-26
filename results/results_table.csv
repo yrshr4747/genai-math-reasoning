@@ -1,0 +1,15 @@
+,accuracy,accuracy,avg_tokens,avg_tokens
+dataset,gsm8k,svamp,gsm8k,svamp
+Standard (8-shot),9.0,54.67,8.3,8.0
+Few-shot CoT,66.5,80.67,174.2,96.9
+Zero-shot-CoT,62.0,73.33,137.0,97.7
+Plan-and-Solve (PS+),65.5,77.67,295.2,207.1
+Least-to-Most,52.0,66.33,135.2,74.3
+PoT (strict `ans`),12.5,37.33,79.0,42.2
+PoT,56.5,79.0,79.0,42.2
+PoT + self-repair (ours),57.5,79.33,82.1,42.9
+Self-Consistency,74.0,86.33,1760.2,1036.0
+CFAG: 2-format gate + full SC,74.5,86.67,1182.6,537.3
+3-format gate + full SC,76.5,87.33,1169.4,556.5
+Cascade without PoT repair,79.0,87.33,1029.8,473.7
+Cross-Format Cascade (ours),79.0,87.33,1017.6,474.3
